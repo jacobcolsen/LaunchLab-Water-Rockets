@@ -1,12 +1,12 @@
-Django==6.0.7
+Django==6.0.11
 django-environ==0.14.0
 psycopg[binary]==3.3.4
-djangorestframework==3.17.1
+djangorestframework==3.18.3
 channels==4.3.2
 channels_redis==4.3.0
 redis==5.2.1
 daphne==4.2.3
 numpy==2.5.1
 qrcode==8.2
-pillow==12.3.0
+pillow==13.0.0
 whitenoise==6.12.0
